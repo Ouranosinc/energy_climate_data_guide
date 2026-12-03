@@ -4,6 +4,8 @@ title: Technical Guide on Climatic and Hydrological Design Criteria for Hydroele
 
 ## Overview
 
+[Download the full guide (PDF, French)](./VersionPublique_GuideCritereConceptionChangementsClimatiques.pdf)
+
 The *Technical Guide on Climatic and Hydrological Design Criteria for Hydroelectric Infrastructure in the Context of Climate Change*, prepared by Hydro-Québec, provides guidance to help engineers make informed and systematic decisions regarding design criteria.
 
 ## Purpose
