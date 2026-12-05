@@ -1,53 +1,45 @@
 ---
 title: Climate-Information Gaps and Limitations
-
 ---
 
-This page identifies gaps in climate information, datasets, and methods relevant for the use of climate data in the electricity sector.
+A data gap occurs when a utility cannot obtain the information it needs while a data limitation affects what the utility can determine from the information it has. The following sections describe common gaps and limitations in climate information for electricity-sector applications. The examples illustrate how these gaps can affect, for example, the ability to assess risk, plan operations, or design infrastructure. They were identified through workshops and interactions with Canadian electricity-sector practitioners and through the scientific literature. The examples are not exhaustive, and the gaps and limitations may differ for other regions or applications.
 
+The solutions to these gaps and limitations depend on the decision context, the data available, and the resources of the organization. The [Assessing Data Suitability](../apply_climate_data/risk_step3_hazard.qmd#assessing-data-suitability) section provides guidance for evaluating whether a dataset is fit for purpose while the [Selecting Appropriate Indicators](../apply_climate_data/risk_step3_hazard.qmd#selecting-appropriate-indicators) section describes how to choose variables that represent the hazard or exposure of interest. 
 
-## 1. Mismatch between decision scale and climate data scale
+Finally, while these gaps can be barriers to using climate information, it is worth pointing out that workshop participants identified organizational practices as generally more impactful barriers than  the gaps and limitations listed here. See the [Gaps in Organizational Capability](../organizational_capability/gaps_organization.qmd) section for examples of how organizational practices can affect the use of climate information.
 
-- Insufficient **temporal resolution** for operational decisions</br>
-Utilities often need hourly or sub-hourly information, but climate datasets remain monthly or daily.
-- Insufficient **spatial resolution** for operational decisions</br>
-Energy applications need local information, models provide the average conditions over a large area.
+## Spatial and temporal resolution
 
-## 2. Sparse, discontinuous, or non-representative observational records
+**Temporal resolution.** Some utility operations require climate data at hourly (or finer) intervals, while available datasets may provide only daily or monthly values. For example, a daily mean temperature cannot show whether extreme temperatures coincided with the hour of peak demand. Wind-generation forecasting and outage management can also require hourly wind data. The [example](../sectors/planning/demand.qmd#detailed-discussion) in demand forecasting illustrates how hourly weather inputs are used in a load model. This [example](Data_Transformation.qmd#fig-qdc-hourly-example) shows how changes from daily climate-model output can be applied to historical hourly temperatures for power-system planning.
 
-- Common problems include short records, changes in instruments or siting, missing data, weak coverage in mountains, along coasts, in northern service territories or forested corridors, and near reservoirs or hydro basins, plus poor representation of variables that utilities need, such as urban vs rural data.
+**Spatial resolution.** Electricity-sector applications often need information for a specific site or asset, while gridded climate data describe conditions over a wider area. A grid-cell average can mask local differences in temperature or wind exposure. For example, when assessing conductor ratings along an overhead line, wind exposure near buildings may differ from exposure in open areas along the same route. The spatial resolution [guidance](../sectors/infrastructure/infrastructure_design.qmd#spatial-resolution-callout) for infrastructure design discusses how well a station or grid cell represents a particular span.
 
-## 3. Design-relevant extremes are often inadequately characterized
+To compare both spatial resolution and the finest available time step, see this [table](../datasets/Datasets_Overview_Table.qmd).
 
-- Utilities do not just need mean temperature or annual precipitation. They need the tails, but many datasets resolve these poorly, especially when events are short-lived or localized. Also, historical information on some past hazard are simply lacking (e.g. freezing rain).
+## Historical records and dataset uncertainty
 
-## 4. Lack of information on compound and correlated hazards
+**Incomplete or unrepresentative observations.** Records may be too short, contain gaps or span changes in instruments or station locations. Station coverage can be sparse in northern service territories, along forested corridors, in mountains, along coasts and near reservoirs. Even a station record that covers the full period of interest may represent conditions quite different from those at the asset. See for example the [coverage and site limitations of AHCCD and CanHom station data](../datasets/observed_data/AHCCD-CanHom_Station_Data.ipynb#limitations-of-ahccd-canhom).
 
-- Failures are frequently caused by combinations of hazards, but scientific literature and data on compound events is relatively limited.
+**Uncertainty in historical datasets.** A gridded historical product such as reanalysis can supply inputs where local records are incomplete. Yet the same gaps limit how well an analyst can check those inputs at the site for the variable or event of interest. [Assessing Data Suitability](../apply_climate_data/risk_step3_hazard.qmd#assessing-data-suitability) explains how to evaluate candidate data for a hazard assessment.
 
-## 5. Future climate uncertainty is difficult to translate into operational decisions  
+Assessing fitness for purpose also depends on knowing how the data were prepared. If information about processing or limitations is lost when data pass between teams, the receiving team may struggle to judge whether the inputs suit its decision. See the [example of information passing between utility teams](../organizational_capability/gaps_organization.qmd#governance-and-oversight).
 
-- Climate information is often delivered in forms that are scientifically valid but operationally awkward: [emissions scenarios](../datasets/climate_projection_data/Climate_Projection_Datasets.qmd#emissions-scenarios), ensemble spreads, percentile changes, or annual mean anomalies. Also, no probabilities are assigned to future CMIP climate scenarios. 
+## Extreme events and compound hazards
 
-## 6. Data uncertainty is often difficult to translate into operational decisions 
+**Rare or localized extremes.** Short records can make it difficult to estimate how often rare events occur or how intense they can be. Coarse spatial or temporal resolution can also obscure brief or localized extremes. For example, extreme temperatures matter when estimating peak electricity demand. In infrastructure design, rare rainfall and wind events can inform design criteria. For rainfall, intensity–duration–frequency (IDF) curves relate rainfall intensity to event duration and frequency. The Dam Safety Review [discussion of data gaps](../sectors/infrastructure/dam_safety_review.qmd#gaps-and-recommendations) explains why estimates for rare design events can be difficult to obtain, especially for future conditions.
 
-- Uncertainty related to datasets like reanalysis is difficult to evaluate and use in practice.
+**Compound hazards.** Records may describe individual hazards in detail while providing little evidence about the conditions under which they occur together. For example, separate estimates of extreme wind speed and ice accumulation cannot show what wind speeds occurred while ice was on an overhead line. Gaps in freezing-rain records can further limit the assessment. See [Selecting Appropriate Indicators](../apply_climate_data/risk_step3_hazard.qmd#selecting-appropriate-indicators) for guidance on choosing what to measure for a hazard assessment.
 
-## 7. Hydrology and land-surface process gaps for water-dependent utilities
+For enterprise risk assessments and emergency plans, the exposure or service consequence of interest helps determine what to measure during a drought, flood, wildfire or storm. See [Selecting Appropriate Indicators](../apply_climate_data/risk_step3_hazard.qmd#selecting-appropriate-indicators).
 
-- Very few operational products provide information on hydrology and land-surface processes in Canada.
+## Hydrology and land-surface information
 
-## 9. Limited subseasonal-to-decadal (S2D) actionable information
+**Gaps in basin-scale information.** Water-dependent utilities can have difficulty finding hydrological and land-surface data at the spatial and temporal resolution needed for hydroelectric generation forecasting or hydraulic design. For example, when assessing whether a dam can safely handle a flood, engineers may use a hydrological model to estimate how much water a storm could send into the reservoir. The rainfall data need to capture where and when rain fell across the basin. If streamflow observations are sparse, engineers have less evidence to check the modelled response. See [how hydrological models estimate streamflow and reservoir inflows](../sectors/infrastructure/dam_safety_review.qmd#hydrological-models).
 
-- Many utility actions sit between weather and climate timescales, leaving a gap between short-range meteorology and long-range climate planning.
+## Forecast lead times, projection coverage and future uncertainty
 
-## 10. Climate Projections end in 2100
+**Forecast lead time.** Many utility decisions fall between short-range weather forecasting and long-term climate planning. The usefulness of a forecast depends on how far ahead the decision is made and how specific the weather information needs to be. For example, a seasonal forecast can indicate the chance of a warmer-than-usual winter, while a crew scheduling outdoor work needs a shorter-range forecast for the days in question. [Forecasts, Projections and Predictability](Temporal_Horizons_Predictability.qmd) explains how forecast information changes with lead time and lists resources for subseasonal, seasonal and decadal forecasts.
 
-- Planning horizons for infrastructure may exceed the temporal horizon of current climate projections, which are produced and abundant until 2100. While some simulations extend beyond 2100 and until 2300, very little information and data is available.
+**Projection coverage.** A climate projection may end before an asset reaches the end of its service life. The projection datasets listed in this guide extend through 2100. For example, if a utility expects a dam to remain in service after 2100, those projections leave part of its service life beyond the period assessed. Check the **Future Coverage** column in [Compare Documented Datasets](../datasets/Datasets_Overview_Table.qmd) against the years your assessment needs to cover.
 
-
-<!-- Addtional info:
-https://homepages.see.leeds.ac.uk/~lecajd/papers/nclimate2350.pdf
-https://www.sciencedirect.com/science/article/pii/S2212096320300462
-https://www.nature.com/articles/s41467-018-07894-4
--->
+**Interpreting future uncertainty.** Even when projections cover the full planning period, a summary of projected climate change can be difficult to translate into an assessment of asset or system performance. For example, a projected change in annual average temperature tells a utility little about the extreme temperatures that could drive peak electricity demand. Emissions scenarios describe plausible futures and come without assigned probabilities. The range of projections also depends on which climate models are included. See [Emissions Scenarios](Emissions_scenarios.qmd) for guidance on choosing scenarios and [Uncertainty and Confidence](Uncertainty_Confidence.qmd#uncertainty) for how scenario choice, model differences and natural climate variability contribute to the range of outcomes.
