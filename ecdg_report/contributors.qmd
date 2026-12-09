@@ -49,6 +49,10 @@ The following individuals authored or co-authored particular pages or clearly de
 The following individuals reviewed draft material or provided technical and practical feedback:
 
 - Charles Malenfant, Hydro-Québec
+- Tyler Hampton, Manitoba-Hydro
+- Ali Rezaei, Manitoba-Hydro
+- Andrea Wruth, Manitoba-Hydro
+- Liza Zhen, Manitoba-Hydro
 - <span class="mark-red">[Name], [organization]</span>
 - <span class="mark-red">[Name], [organization]</span>
 
