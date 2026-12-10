@@ -4,17 +4,21 @@ title: Infrastructure Design
 
 ## Summary Description
 
-Heat is a key consideration when designing or upgrading high-voltage overhead transmission lines because it affects both conductor clearance and allowable current. Electrical current and sunlight heat a conductor, while air temperature and wind affect how quickly it cools. For many conventional conductor designs, heating lengthens the conductor, reduces mechanical tension and increases the downward displacement between supports, called **sag**. The response depends on the conductor's construction and installation. Conductor temperature is also central to **ampacity**, the allowable current under specified conditions. Climate information can help identify the weather conditions a line may face at its location over its service life, including hot periods that could coincide with high demand.
+Climate change may affect the thermal performance of overhead transmission lines by altering air temperature, wind patterns, solar radiation, and the duration of extreme-heat events. These factors influence conductor temperature, which in turn affects both line clearance and current-carrying capability. Climate-informed assessments can help utilities evaluate whether existing or planned transmission assets remain suitable under future operating conditions.
+
+Heat is a key consideration when designing or upgrading high-voltage overhead transmission lines because it affects both conductor clearance and allowable current. Electrical current and sunlight heat a conductor, while air temperature and wind affect how quickly it cools. For many conventional conductor designs, heating lengthens the conductor, reduces mechanical tension and increases the downward displacement between supports, called **sag**. The response to the sag depends on the conductor's construction and installation. Conductor temperature is also central to **ampacity**, the allowable current under specified conditions. [For design, climate data can help assess how often and for how long high air temperatures, weak winds and strong sunlight may coincide along the route over the line’s service life.]{style="color: red;"} [High air temperatures can also affect how much load pole-top and pad-mounted distribution transformers can carry. Those assets require a separate thermal assessment.]{style="color: red;"}
 
 ## Role in the Electricity System
 
-Overhead lines connect generation, substations and demand centres. Their conductors must remain an appropriate distance from the ground, roads, cycle paths, river crossings, buildings, vegetation and other objects along the right-of-way. As conductor temperature rises, thermal expansion usually increases sag and reduces vertical clearance. The applicable clearance depends on the object or crossing being assessed. Transmission corridors generally have wider rights-of-way and more stringent vegetation clearance requirements than distribution lines, which reduce the likelihood of vegetation encroachment. Vegetation can nevertheless be relevant in specific transmission settings,  for example along a transmission line supported by wood poles where vegetation management has lapsed.  Inadequate separation from vegetation or other objects such as vehicles can lead to contact or electrical arcing, faults and outages; an arc involving vegetation can also start a fire ([Hydro-Québec: safety near transmission lines](https://www.hydroquebec.com/safety/vegetation/understand-transmission-lines.html)). The limiting location may be a particular span or crossing, rather than the line as a whole. Conductor temperature also affects material performance and the thermal limits of associated components. A line's usable transfer capability may be limited by these factors or by other system constraints; ampacity is a current limit, not a direct measure of power delivered.
+Overhead lines connect generation, substations and customers and must maintain appropriate distances from the ground, roads, river crossings, buildings, vegetation and other objects along the right-of-way. As conductor temperature rises, thermal expansion usually increases sag and reduces vertical clearance. The applicable clearance depends on the object or crossing being assessed. [A particular span, the section between adjacent supports, or a crossing can govern the clearance assessment.]{style="color: red;"} [Insufficient clearance can lead to contact or electrical arcing, which can cause faults, outages or fires.]{style="color: red;"} ([Hydro-Québec: safety near transmission lines](https://www.hydroquebec.com/safety/vegetation/understand-transmission-lines.html)).
 
-With current and other weather conditions unchanged, warmer air generally reduces cooling and raises conductor temperature. Hot weather can narrow the margin between a loaded conductor's temperature and its allowable temperature, especially when wind is weak or solar heating is strong. When conductor temperature limits how much current the line can carry, the allowable current may need to be lower than it would be under cooler or windier conditions. In some regions, hot periods may also coincide with increased cooling demand ([see Demand Forecasting](../planning/demand.qmd)). Hot weather may increase electricity demand, but that does not mean every line carries more current. Its effect on a line’s allowable current also depends on local weather and the line’s design.
+[Warmer air generally slows conductor cooling at a given current. Weak winds and strong sunlight can further narrow the margin between the operating temperature and the allowable limits of the conductor and its fittings. When the line's thermal rating governs how much power it can transfer, operators may need to reduce current. In some regions, this can coincide with higher electricity demand for cooling ([see Demand Forecasting](../planning/demand.qmd){style="color: inherit;"}).]{style="color: red;"}
+
+[As extreme heat increases with [climate change](../../apply_climate_data/IPCC_information.qmd){style="color: inherit;"}, lines whose ratings are governed by conductor temperature may face these restrictions more often or for longer periods. Some older lines were designed using historical weather assumptions that may become less representative of the conditions they face over the rest of their service lives.]{style="color: red;"}
 
 ## Methods and Models
 
-Conductor-temperature and sag-tension analyses work together: the first estimates how hot a conductor becomes under specified loading and weather; the second assesses the resulting sag and clearance.
+Conductor-temperature and sag-tension analyses work together: the first estimates operating temperatures of a conductor under specified loading and weather; the second assesses the resulting sag and clearance.
 
 :::{#characteristics-callout .callout collapse="true"}
 ### Characteristics
@@ -29,19 +33,19 @@ where $T_c$ is conductor temperature and resistance $R$ varies with temperature.
 
 **Sag-tension analysis** relates conductor temperature, construction, span geometry and mechanical tension to sag. Engineers assess the resulting clearance at relevant spans and crossings against applicable requirements. The allowable current is then calculated for the governing temperature and stated weather assumptions. A warmer air temperature alone does not determine a unique new rating.
 
-Measurements of conductor temperature or sag, together with local weather and current observations, can help check a model and identify spans for closer assessment. Their usefulness depends on placement, calibration and how well they represent conditions along the line.
+Measurements of conductor temperature or sag, together with local weather and current observations, can help check a model and identify spans for closer assessment. [When using these measurements to check the model, consider where the sensors are placed, how they are calibrated and how well the measurements represent conditions at the spans being assessed.]{style="color: red;"}
 :::
 
 :::{#key-climate-inputs-callout .callout collapse="true"}
 ### Key Climate Inputs
-Air temperature, wind speed and direction, and solar radiation affect conductor temperature. Local observations help characterize present conditions. The analysis should consider whether hot, sunny and low-wind conditions occur together rather than combining variables without documenting the assumption.
+Air temperature, wind speed and direction, and solar radiation affect conductor temperature. [Local observational records show the range of conditions the line has experienced and help establish a baseline for comparing future conditions.]{style="color: red;"} [Use these records to check whether high temperatures, strong sunlight and weak winds occur at the same time.]{style="color: red;"}
 
-For a climate-informed design or upgrade review, plausible future conditions over the asset's expected life should be examined, including the timing and duration of hot events. The choice of future conditions should reflect the underlying uncertainty. See the guide's [climate-dataset overview](../../climate_data_fundamentals/Climate_Datasets_Overview.qmd) and [uncertainty guidance](../../climate_data_fundamentals/Uncertainty_Confidence.qmd).
+For a climate-informed design or upgrade review, plausible future conditions over the asset's expected life should be examined, including the timing and duration of hot events mindful of inherent uncertainty. See the guide's [climate-dataset overview](../../climate_data_fundamentals/Climate_Datasets_Overview.qmd) and [uncertainty guidance](../../climate_data_fundamentals/Uncertainty_Confidence.qmd).
 :::
 
 :::{#non-climate-inputs-callout .callout collapse="true"}
 ### Non-Climate Inputs
-The analysis also needs conductor and fitting properties; line current or expected loading; span geometry, installed tension and as-built clearances; and the criteria used to assess conductor temperature and clearance. These inputs are line-specific. Loading matters when examining whether a hot-weather period could constrain a particular line.
+The analysis also needs conductor and fitting properties; line current or expected loading; span geometry, installed tension and as-built clearances; and the criteria used to assess conductor temperature and clearance. These inputs are line-specific.
 :::
 
 :::{#model-outputs-callout .callout collapse="true"}
@@ -51,28 +55,28 @@ The associated analyses can produce an estimated conductor temperature for each 
 
 :::{#temporal-resolution-callout .callout collapse="true"}
 ### Temporal Resolution
-The required time step depends on the decision and the method. A steady-state calculation represents specified loading and weather conditions; changing conditions require a time-varying analysis. When the question concerns a particular hot period, the climate and loading information must be detailed enough to examine conditions that occur simultaneously. A daily air-temperature value alone cannot describe concurrent hourly wind and solar conditions needed for a line-rating calculation. No single time step is established here for every design review.
+The required time-step depends on the decision and the method. A steady-state calculation represents specified loading and weather conditions; changing conditions require a time-varying analysis. When the question concerns a particularly hot period, the climate and loading information must be detailed enough to examine conditions that occur simultaneously. A daily air-temperature value alone cannot describe concurrent hourly wind and solar conditions needed for a line-rating calculation. No single time-step is established here for every design review.
 :::
 
 :::{#spatial-resolution-callout .callout collapse="true"}
 ### Spatial Resolution
-Weather exposure and clearance can vary along a route. The engineering assessment therefore considers relevant spans and crossings, while evaluating how well a weather observation or climate-data grid represents those locations. Terrain, shelter and sun exposure can make conditions at one span differ from those elsewhere on the line. A gridded climate value is not, by itself, a measurement at a particular conductor.
+Weather exposure and clearance can vary along a route. The engineering assessment should therefore consider relevant spans and crossings, while evaluating how well a weather observation or climate-data grid represents those locations. Terrain, shelter and sun exposure can make conditions at one span differ from those elsewhere on the line. [Check how well the gridded climate data represent weather conditions at the span or crossing being assessed.]{style="color: red;"}
 :::
 
 :::{#frequency-of-analysis-callout .callout collapse="true"}
 ### Frequency of Analysis
 The assessment can be revisited when loading forecasts, asset condition, climate information or applicable criteria change.
+
+[Revisit the assessment as part of periodic asset-management reviews and when planning refurbishment or uprating. Reassess sooner if updated load forecasts or changes in generation could materially alter loading on the line, if new climate projections change the hot-weather conditions used in the assessment, or if inspections or changes in vegetation management raise concerns about clearance.]{style="color: red;"}
 :::
 
 ## Detailed Discussion
 
-Clearance and allowable current are related but require separate checks. Which limit governs depends on line geometry, conductor and fittings, loading, wind and solar radiation, and the applicable engineering criteria.
+Clearance and allowable current are related but require separate checks. Assessment depends on line geometry, conductor and fittings, loading, wind and solar radiation, and the applicable engineering criteria.
 
-For a new line, climate-informed design may affect route and span choices, support height, conductor selection and the allowance for future loading and weather. For an existing line, an assessment can first identify the limiting spans and verify as-built geometry before choosing a targeted intervention. Re-tensioning, changing support geometry or height, replacing a conductor, or replacing a support structure may address different causes of inadequate clearance or thermal capacity; each requires checks of structural loads and the rest of the circuit. The preferred measure depends on the site and on what actually limits the line.
+[**Design adaptations.** For a new line, consider route, span layout, support height and conductor selection together. For an existing line, identify the limiting spans and verify as-built geometry before choosing an upgrade. Depending on the constraint, options include re-tensioning, modifying supports or installing high-temperature, low-sag conductors. Check how the proposed changes affect structural loads and the rest of the circuit. When setting design margins, consider how future heat and load growth could affect clearance and allowable current over the line's service life.]{style="color: red;"}
 
-Putting a line underground removes the overhead sag and ground-clearance issue for that segment, but creates a different cable system with its own heat-dissipation, installation and repair constraints. Route conditions, cost and other project objectives therefore determine whether undergrounding is suitable.
-
-Operational measures such as dynamic ratings, redistributing power flows and real-time monitoring may help operators manage changing conditions within verified limits, but they do not create physical clearance where it is lacking.
+[**Operational measures.** Dynamic line ratings use local weather or conductor measurements to adjust allowable current as conditions change. The same monitoring can alert operators when a line is approaching its limits. Redistributing power flows can reduce loading. These measures help operators manage the line within its verified temperature and clearance limits.]{style="color: red;"}
 
 Planned outages can sometimes be scheduled to avoid periods when heat and demand put the system under greater pressure, subject to access, reliability and other constraints. The guide discusses that decision in [Outage Scheduling](../operations/outage_scheduling.qmd).
 
