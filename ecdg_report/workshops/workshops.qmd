@@ -1,0 +1,42 @@
+---
+title: How Electricity Sector Workshops Shaped the Guide
+aliases:
+  - intro_workshops.html
+---
+
+This guide was developed through interactions and guidance from sector champions from the participating Canadian energy utilities, as well as through a series of workshops with employees from these organizations. The insights gathered from these workshops are integrated throughout the guidance, with illustrative examples of applications provided across various [energy sector activities](../sectors/electricity_sector_activities.qmd).
+
+## First workshop series
+
+The workshops aimed to better understand how climate information was used in the Canadian electrical industry and to identify missing information, such as climate variables or tools, in decision-making processes that rely on climate information.
+
+<div style="text-align: center;">
+<img src="image/ieso.jpg" alt="Workshop" width="800">
+</div>
+
+*Participants typically worked in small teams of two to five people. In some cases, particularly during online sessions, they completed the exercises individually.*
+
+### Workshop exercises
+
+In the first round of workshops, participants were asked to describe a decision from their own work and explain how climate information informed that decision. They considered the planning horizon, relevant codes or standards, and whether they used climate information in a model or rather to inform professional judgment. For each decision, participants identified the climate variables and thresholds needed, along with the geographic coverage, spatial and temporal resolution, time period, and update frequency. They then compared those requirements with the datasets they used, discussing why they chose those sources, how they validated the data, and how biases or uncertainty could affect the analysis. The workshops concluded by comparing validation practices and by identifying gaps such as missing variables, insufficient resolution, or a lack of analysis tools. The workshop examples informed the descriptions of electricity-sector activities in this guide.
+
+### Participation
+
+The table below shows the number of workshops held at each organization and the number of participants involved. In total, 6 organizations took part in a total of thirteen workshops and engaged over 140 participants. From these sessions, 73 distinct case studies were collected to inform and populate the guidance.
+
+| Organization | Number of workshops | Number of participants |
+| --- | ---: | ---: |
+| Ontario Power Generation | 3 | 22 |
+| Hydro-Québec | 2 | 21 |
+| Hydro One | 1 | 8 |
+| Manitoba Hydro | 2 | 24 |
+| Independent Electricity System Operator | 3 | 51 |
+| BC Hydro | 2 | 18 |
+| Total | 13 | 144 |
+
+
+## Draft guide review workshop
+
+Another workshop with 31 participants was held around a year later at the Independent Electricity System Operator (IESO) office in Toronto. This time, the workshop focused on reviewing a first draft of the guide, identifying where it needed revision, and setting priorities for the remaining duration of the project.
+
+Participants worked in small groups to test the [Organizational Maturity Self-Assessment](../organizational_capability/Maturity_Matrix.qmd) and suggest improvements.  Participants then reviewed the draft guide in rotating small-group discussions to identify where the guidance was sufficient, unclear, or missing. In a tabletop exercise, participants applied the draft [climate vulnerability and risk assessment framework](../apply_climate_data/Adaptation.qmd#vulnerability-and-risk-assessments) to a realistic operational scenario and assessed its practicality, clarity, and completeness. A subsequent exercise asked participants to review barriers to using climate information, identify which gaps mattered most, and develop examples from their work. For related guidance, see [Climate-Information Gaps and Limitations](../climate_data_fundamentals/gaps_data.qmd) and [Organizational Gaps and Barriers](../organizational_capability/gaps_organization.qmd).
