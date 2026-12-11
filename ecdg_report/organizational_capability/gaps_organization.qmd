@@ -36,6 +36,15 @@ These categories are interdependent. For example, limited climate literacy can m
 
 **Governance of climate information is limited.** Ownership of climate assumptions may be unclear. Important records or material limitations may also be lost during hand-offs. The [Organizational Maturity Self-Assessment](./Maturity_Matrix.qmd) can help identify related gaps in organizational and technical practices. Within a climate risk or adaptation process, [Step 7: Reporting or Institutionalizing the Decision](../apply_climate_data/risk_step7_institute.qmd) provides related guidance on documentation and continuity.
 
+::: {.callout-note collapse="true" title="Workshop example: How climate information reaches utility teams"}
+
+A common observation from the workshops was that climate information typically follows a chain of use within organizations. It begins with initial users—often from water resources or meteorology teams—who collect climate data and possess strong knowledge of its limitations and biases. These users process or reconstruct the data before passing it along to other teams, such as those responsible for load forecasting or outage planning. However, critical information about the data’s limitations is often lost along the way, as each team tends to assume that the data they receive has already been validated and corrected for uncertainties.
+
+Another category of climate information users includes those who rely on standards, such as design values from organizations like the CSA or internal norms. These users may not be familiar with the origins or limitations of the data but trust that the authoritative body behind the standards ensures its reliability.
+
+![Workshop participants' account of how climate information reaches utility decisions.](image/info_flow.png){#fig-workshop-information-flow width=800 fig-alt="Workshop diagram of how climate information passes from data providers to teams making utility decisions."}
+:::
+
 **External expertise is used without sufficient oversight.** External support may be appropriate and necessary, but the organization remains accountable for overseeing the work and retaining a usable record of its methods and limitations. [Procuring Physical Climate-Risk Assessments](./Guidance_Harrington.qmd) explains what to ask providers and what evidence or warning signs to look for; it does not cover every form of external climate service.
 
 ## Methods and workflows
