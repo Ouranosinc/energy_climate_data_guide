@@ -168,11 +168,8 @@ website:
                 href: resources/tools/Point_Location_Compare.ipynb
       - text: "Contributors and acknowledgements"
         href: contributors.qmd
-      - section: Workshops
-        href: workshops/intro_workshops.ipynb
-        contents:
-          - workshops/content_particip.ipynb
-          - workshops/findings.ipynb
+      - text: Sector Input
+        href: workshops/workshops.qmd
       - section: "Development Resources"
         contents:
           - text: "Sector Page Template"

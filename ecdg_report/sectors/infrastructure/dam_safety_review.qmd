@@ -34,7 +34,7 @@ The Canadian Dam Association provides [links to regional legislation documents](
 
 The following sections highlight some methods and models used in DSR. Among the wide variety of field expertise required for a comprehensive review (e.g. structure, geotechnical, hydrological, hydraulic, seismic, mechanical, electrical, etc.) methods presented here will focus on hydrology which is immediately affected by climate change. Other types of methods and models are briefly discussed.
 
-The figure below summarizes decision-making challenges faced by professionals involved in dam safety review in the electricity sector in Canada. These challenges were shared during the [workshops](../../workshops/intro_workshops.ipynb) held in 2025. [**Q: Miro Board needs editing!!**]{.mark-red} The examples illustrate the links between methods, models, the related data as well as challenges when using the methods and models detailed below.
+The figure below summarizes decision-making challenges faced by professionals involved in dam safety review in the electricity sector in Canada. These challenges were shared during the [workshops](../../workshops/workshops.qmd) held in 2025. [**Q: Miro Board needs editing!!**]{.mark-red} The examples illustrate the links between methods, models, the related data as well as challenges when using the methods and models detailed below.
 
 <iframe width="768" height="640"  data-external="1" src="https://miro.com/app/live-embed/uXjVJqigpIU=/?focusWidget=3458764648311837665&embedMode=view_only_without_ui&embedId=860608574556" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
 
