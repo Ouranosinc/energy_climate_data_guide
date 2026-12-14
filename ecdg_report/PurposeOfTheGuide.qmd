@@ -1,5 +1,6 @@
 ---
 title: About and How to Use This Guide
+notebook-view: false
 ---
 
 ## Context
@@ -34,6 +35,14 @@ Then progressively ask:
 - How will the result inform the decision?
 
 The answers to these questions help in framing the climate information requirements and can be refined as the analysis develops.
+:::
+
+::: {#activity-examples .callout-note collapse="true" title="Explore examples of electricity-sector climate-data needs"}
+
+The diagram connects activities, decisions and climate variables in electricity-sector decisions based on examples applications discussed in the workshops. 
+
+{{< embed _activity_sankey/activities.ipynb#activity-sankey >}}
+
 :::
 
 The pathways below provide starting points for different needs; readers can move among them as their questions develop.

@@ -20,6 +20,7 @@ project:
     - auto-open-callout.js
     - organizational_capability/*.xlsx
     - apply_climate_data/Indigenous_Knowledge_Guidance.pdf
+    - resources/VersionPublique_GuideCritereConceptionChangementsClimatiques.pdf
 
 website:
   title: "Climate Data for the Electricity Sector"
