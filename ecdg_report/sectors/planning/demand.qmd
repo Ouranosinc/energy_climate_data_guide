@@ -30,7 +30,7 @@ In practice, demand forecasting is often conducted using end-use approaches (@IE
 
 ![Figure 1. Conceptual link between climate drivers and demand parameters](image/Fig1_Conceptual_link_between_climate_drivers_and_demand_parameters.png)
 
-The figure below briefly resumes decision-making challenges faced by professionals in the demand sector of the electricity system in Canada. These challenges were shared during the [workshops](../../workshops/intro_workshops.ipynb) held in 2025. These examples linked together the methods and models as well as characteristics presented in the following section such as [ key climate inputs](#key-climate-inputs).
+The figure below briefly resumes decision-making challenges faced by professionals in the demand sector of the electricity system in Canada. These challenges were shared during the [workshops](../../workshops/workshops.qmd) held in 2025. These examples linked together the methods and models as well as characteristics presented in the following section such as [ key climate inputs](#key-climate-inputs).
 
 <iframe width="768" height="640" data-external="1" src="https://miro.com/app/live-embed/uXjVJqigpIU=/?focusWidget=3458764648311837438&embedMode=view_only_without_ui&embedId=914879544290" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
 

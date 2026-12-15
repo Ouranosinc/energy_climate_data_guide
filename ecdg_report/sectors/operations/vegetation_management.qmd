@@ -169,7 +169,7 @@ For specific projects.
 ## Detailed Discussion
 :::{#id1 .callout collapse="true"} 
 ### (click to expand)
-Participants in the [workshops](../../workshops/intro_workshops.ipynb) noted the growing potential of Artificial Intelligence (AI) to enhance VM. For example, predictive models of vegetation growth or tree health—incorporating climate forecasts—could help prioritize interventions in high-risk areas. @Savva2025 reviewed AI-driven remote sensing approaches for VM near power lines, highlighting the integration of AI with LiDAR data and the use of weather variables (such as temperature and wind speed) as model inputs (@wu2022, @Taylor2022VegetationMgmtOutages).
+Participants in the [workshops](../../workshops/workshops.qmd) noted the growing potential of Artificial Intelligence (AI) to enhance VM. For example, predictive models of vegetation growth or tree health—incorporating climate forecasts—could help prioritize interventions in high-risk areas. @Savva2025 reviewed AI-driven remote sensing approaches for VM near power lines, highlighting the integration of AI with LiDAR data and the use of weather variables (such as temperature and wind speed) as model inputs (@wu2022, @Taylor2022VegetationMgmtOutages).
 
 Some use of climate information in VM practice is also resumed in the figure below. There is an interest in climate variables that can break trees such as wind or freezing rain which can cause power outages. 
 
@@ -180,7 +180,7 @@ Some use of climate information in VM practice is also resumed in the figure bel
 ## Gaps and Recommendations
 :::{#id1 .callout collapse="true"} 
 ### (click to expand)
-As climate information becomes increasingly integrated into VM—especially with the adoption of AI for predictive management—participants in the [workshops](../../workshops/intro_workshops.ipynb) emphasized the need for practical tools to preprocess and manage climate data within existing field operations and equipment.
+As climate information becomes increasingly integrated into VM—especially with the adoption of AI for predictive management—participants in the [workshops](../../workshops/workshops.qmd) emphasized the need for practical tools to preprocess and manage climate data within existing field operations and equipment.
 
 Another participant highlighted the opportunity to use spatial analogs to improve resiliency against forest fires. By examining regions that have already adapted or enhanced their vegetation management (VM) practices in response to climate change or forest fires, organizations can identify adaptation and resilience strategies that may soon be necessary in their own areas. For example, California has shifted its wildfire mitigation strategy for powerline ignitions: instead of relying solely on tree trimming, utilities now proactively shut down power lines when a branch comes into contact. This approach is feasible due to the redundancy built into California’s grid (@CastroRootJohnson2023).
 
