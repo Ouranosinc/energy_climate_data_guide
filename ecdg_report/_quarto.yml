@@ -168,7 +168,7 @@ website:
                 href: resources/tools/Point_Location_Compare.ipynb
       - text: "Contributors and acknowledgements"
         href: contributors.qmd
-      - text: Sector Input
+      - text: Practitioner Input
         href: workshops/workshops.qmd
       - section: "Development Resources"
         contents:
