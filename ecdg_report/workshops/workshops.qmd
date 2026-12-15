@@ -1,7 +1,6 @@
 ---
 title: How Electricity Sector Workshops Shaped the Guide
-aliases:
-  - intro_workshops.html
+
 ---
 
 This guide was developed through interactions and guidance from sector champions from the participating Canadian energy utilities, as well as through a series of workshops with employees from these organizations. The insights gathered from these workshops are integrated throughout the guidance, with illustrative examples of applications provided across various [energy sector activities](../sectors/electricity_sector_activities.qmd).
