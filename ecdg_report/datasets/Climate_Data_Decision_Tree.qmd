@@ -19,6 +19,8 @@ Before following the tree, consider the context of the exercise:
 - Are thresholds, extremes, or relationships between variables important?
 
 The decision tree helps identify candidate data categories; check the selected dataset against the full information need and/or the model that will use it.
+
+If a candidate dataset does not cover the location, time step or combination of hazards your decision requires, see [Climate-Information Gaps and Limitations](../climate_data_fundamentals/gaps_data.qmd).
 :::
 
 ## Summary
