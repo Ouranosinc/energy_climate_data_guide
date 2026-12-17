@@ -1,6 +1,6 @@
 ---
 title: Uncertainty and Confidence
-bibliography: ../apply_climate_data/adaptation.bib
+
 ---
 
 Uncertainty is a normal part of investment and everyday decision-making. Everyday humans make plans for retirement savings now knowing what a market will do, choose to switch jobs or simply drive down the highway managing signal from other drivers, infer their actions and drive accordingly without perfect foresight. We are actually fairly adept at making decisions with a certain degree of uncertainty. Therefore, climate-related decisions should not be dismissed simply because of uncertainty or because new information continues to emerge.
@@ -37,13 +37,57 @@ It is important to distinguish confidence from uncertainty. For example, a param
 
 The IPCC communicates findings using both confidence levels (ranging from "very low" to "very high") and likelihood terms (such as "virtually certain" or "exceptionally unlikely") to describe the probability of specific climate outcomes. Likelihood terms are tied to quantitative probability ranges, while confidence levels reflect the quality, consistency and agreement of the scientific evidence. Agreement among ensemble members may contribute to an assessment of confidence, but ensemble agreement alone does not establish confidence because the quality and independence of the evidence must also be considered.
 
-@cannon_2020 have also produced generic confidence tiers to regional-scale projections for all of Canada. They recommend using high to medium confidence indicators for engineering design, as they are supported by strong evidence. Medium to high confidence indicators are suitable for risk analysis, cost/benefit analysis, and exploratory studies, and may sometimes be used in design. Low confidence indicators can be used for exploring the impacts of climate change or loading or structural reliability.
-
 **Signal Confidence:** This is the amount of confidence that can be placed in the overall trend in terms of magnitude and direction of the climate data or climate indicator.
 
 **Data Confidence:** This is the amount of confidence that can be placed in the quantitative use of the climate data itself for applications.
 
 The signal confidence is generally higher than the confidence we may place in data. For example, we may have numerous studies and agreement among climate models that gives greater confidence in a *signal* that extreme precipitation is increasing. However, those same studies may give a range of values for a 1:100 year flood so there may be somewhat less confidence in the *data* itself as it is used directly. Both forms of confidence should be considered in decision making.
+
+### CRBCPI Confidence Tiers for Climatic Design Variables
+
+The Climate-Resilient Buildings and Core Public Infrastructure (CRBCPI) assessment assigned confidence tiers to its regional-scale projected change factors for climatic design variables [@cannon_2020, sec. 1.2].
+
+A projected change factor describes how a climatic design variable is projected to change from a baseline at a given [level of global warming](Time_horizons_GWL.qmd#global-warming-levels). Depending on the variable, it is expressed as a difference or a multiplier. Adding the difference to an appropriate baseline value or multiplying that value by the factor gives an estimated future value [@ECCC2021, {secs. 4 and 5.4}].
+
+The plain-language summary explains how each tier guides the use of those estimates [@ECCC2021, sec. 5.1].
+
+<table class="table">
+<colgroup>
+  <col style="width: 15%">
+  <col style="width: 32%">
+  <col style="width: 53%">
+</colgroup>
+<thead>
+  <tr>
+    <th scope="col">CRBCPI confidence tier</th>
+    <th scope="col">How to use the projected change factor</th>
+    <th scope="col">Climatic design variables</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <th scope="row">Tier 1 &#8212; High</th>
+    <td>Consider the factor when designing new infrastructure. It can also be used with care in detailed risk assessments and adaptation planning.</td>
+    <td><strong>Temperature</strong><br>Maximum and minimum mean daily air temperature, annual mean air temperature<br>January design temperatures (1% and 2.5%), July design temperatures (2.5% dry and wet)<br>Heating degree-days below 18 &deg;C</td>
+  </tr>
+  <tr>
+    <th scope="row">Tier 2 &#8212; Medium</th>
+    <td>Use the factor to frame plausible future changes in risk or cost-benefit analyses, or to explore uncertainty in design.</td>
+    <td><strong>Precipitation</strong><br>Annual total precipitation, annual rainfall<br>15-minute rainfall (1-in-10-year), one-day rainfall (1-in-50-year)</td>
+  </tr>
+  <tr>
+    <th scope="row">Tier 3 &#8212; Low</th>
+    <td>Use the factor for exploratory regional assessments, such as examining how structural reliability responds to different warming and loading assumptions. Direct use in design is discouraged.</td>
+    <td><strong>Moisture</strong> &#8212; Relative humidity<br>
+        <strong>Ice and snow</strong> &#8212; Ice accretion thickness (1-in-20-year), permafrost extent, rain load (1-in-50-year), snow load (1-in-50-year)<br>
+        <strong>Wind</strong> &#8212; Hourly wind pressures (1-in-10-, 1-in-25-, 1-in-50-, and 1-in-100-year), driving rain wind pressure (1-in-5-year)</td>
+  </tr>
+</tbody>
+</table>
+
+*Adapted from [Section 5.1 and Table 1 of the CRBCPI Plain Language Summary](https://publications.gc.ca/collections/collection_2022/eccc/En4-454-2022-eng.pdf#page=7).*
+
+These tiers apply to CRBCPI's regional estimates. Confidence is lower for local estimates, where natural variability can obscure the climate signal and regional models may miss important local processes. The tiers also exclude [uncertainty across emissions scenarios](#scenario-uncertainty). For a specific asset, follow applicable codes and standards for prescribed design values and assess whether the projected change factor is suitable for the site and the engineering decision.
 
 ## References
 
