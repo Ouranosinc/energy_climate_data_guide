@@ -45,24 +45,127 @@ The diagram connects activities, decisions and climate variables in electricity-
 
 :::
 
-The pathways below provide starting points for different needs; readers can move among them as their questions develop.
-
 ## Choose a Pathway
 
-- **[Explore an electricity-sector activity](./sectors/electricity_sector_activities.qmd):** Begin with a planning, operational, infrastructure or reporting task and identify relevant climate inputs, methods and decisions.
-- **[Understand climate data](./climate_data_fundamentals/Climate_Datasets_Overview.qmd):** Review foundational explanations of projections, scenarios, ensembles, downscaling, uncertainty and data formats.
-- **[Find and compare climate datasets](./datasets/Climate_Data_Decision_Tree.qmd):** Select data by decision context, dataset category, variable or documented product.
-- **[Apply climate data](./apply_climate_data/Adaptation.qmd):** Explore how climate information can support adaptation, vulnerability, risk and related decision analyses.
-- **[Build organizational capability](./organizational_capability/Maturity_Matrix.qmd):** Assess organizational maturity, barriers, procurement practices and oversight capacity.
-- **[Use resources, examples and tools](./resources/Climate_Information_Ressources.qmd):** Find external climate-information portals, example applications and analysis-support tools.
+Use your decision brief to choose the pathway that fits your task today. If your analysis reveals a missing variable or a mismatch in scale, update the brief and revisit your dataset choice.
 
-## Supporting Climate-Informed Energy Decisions
+### [Explore an electricity-sector activity](./sectors/electricity_sector_activities.qmd)
 
-For an application-focused example of how to carry the decision brief through data selection, transformation and modelling, see the [Climate Data Decision Tree](./datasets/Climate_Data_Decision_Tree.qmd) and [Integrating Climate Information into Models and Decisions](./apply_climate_data/model_integration.qmd).
+Explore how weather and climate affect electricity-sector activities and how practitioners use climate information in their work.
 
+**Direct links** · [Demand Forecasting](./sectors/planning/demand.qmd), [Outage Scheduling](./sectors/operations/outage_scheduling.qmd), [Infrastructure Design](./sectors/infrastructure/infrastructure_design.qmd) or [Reporting and Disclosure](./sectors/reporting/reporting_disclosure.qmd).
 
-By connecting climate datasets with real-world applications, the guide aims to make climate information more accessible and usable for energy practitioners. It provides a structured overview of [types of climate data](./climate_data_fundamentals/Climate_Datasets_Overview.qmd) and guidance on [applying climate information](./apply_climate_data/Adaptation.qmd) in analysis and decision workflows. In doing so, the guide supports consistent and informed consideration of climate conditions in [electricity-sector planning, operations and management](./sectors/electricity_sector_activities.qmd). The guide also includes a [Maturity Matrix](./organizational_capability/Maturity_Matrix.qmd) for self-assessment that helps organizations reflect on how climate information is currently incorporated into their processes and identify opportunities to strengthen climate-informed practices over time.
+### [Understand climate data](./climate_data_fundamentals/Climate_Datasets_Overview.qmd)
 
+Learn what different types of climate data can tell you about past and future conditions, and how to judge what the data can support in your analysis.
 
+**Direct links** · [Uncertainty and Confidence](./climate_data_fundamentals/Uncertainty_Confidence.qmd) or [Data Transformation Methods](./climate_data_fundamentals/Data_Transformation.qmd).
 
+### [Find and compare climate datasets](./datasets/Climate_Data_Decision_Tree.qmd)
 
+Start here when you need data for a specific task. Use the decision tree to choose a type of data, then shortlist products by variable, coverage and resolution.
+
+**Direct links** · [Find Datasets by Variable](./datasets/Datasets_by_Variable.qmd) or [Compare Documented Datasets](./datasets/Datasets_Overview_Table.qmd).
+
+### [Apply climate data](./apply_climate_data/Adaptation.qmd)
+
+Learn how to use climate information in models and decisions, and how to interpret the results when future conditions are uncertain.
+
+**Direct links** · [Integrating Climate Information into Models and Decisions](./apply_climate_data/model_integration.qmd) or [Adaptation, Risk and Vulnerability: Core Concepts](./apply_climate_data/core_concepts_adapt.qmd).
+
+#### Conducting a Climate Vulnerability and Risk Assessment?
+
+Use this workflow to assess how climate hazards could affect an asset or system and how well it can cope. The assessment helps you decide which risks need attention and what adaptation measures to consider.
+
+Start with Step 1: [Establish the Scope and Context](./apply_climate_data/risk_step1.qmd).
+
+### [Build organizational capability](./organizational_capability/Maturity_Matrix.qmd)
+
+Use the self-assessment to see where your organization can make better use of climate information. Explore what gets in the way of improving current practices. If you need outside expertise, learn how to commission and review a climate-risk assessment.
+
+**Direct links** · [Organizational Gaps and Barriers](./organizational_capability/gaps_organization.qmd) or [Procuring Physical Climate-Risk Assessments](./organizational_capability/Guidance_Harrington.qmd).
+
+### [Use resources, examples and tools](./resources/Climate_Information_Ressources.qmd)
+
+Get practical help using climate information in electricity-sector work.
+
+### Moving between pathways
+
+<style>
+#moving-between-pathways {
+  margin-top: 2.5rem;
+}
+
+#moving-between-pathways > h3 {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+#pathway-diagram figure {
+  margin-top: 0;
+}
+
+#pathway-diagram p:empty {
+  display: none;
+}
+
+#pathway-diagram svg rect {
+  rx: 10px;
+  ry: 10px;
+}
+
+#pathway-diagram .cluster-label {
+  font-size: 1.15em;
+}
+
+#pathway-diagram .edgeLabel,
+#pathway-diagram .edgeLabel .labelBkg,
+#pathway-diagram .edgeLabel p {
+  background-color: var(--bs-body-bg, #fff) !important;
+}
+
+#pathway-diagram .edgeLabel rect {
+  fill: var(--bs-body-bg, #fff) !important;
+  stroke: none;
+}
+</style>
+
+::: {#pathway-diagram}
+```{mermaid}
+%%| fig-align: center
+%%| fig-cap: "Start with the task you have today. Return to dataset selection if you need finer time steps or different variables. If the data are suitable but need preparation, consult Data Transformation Methods. Use Uncertainty and Confidence to interpret what your results can support."
+---
+config:
+  flowchart:
+    curve: linear
+    diagramPadding: 12
+---
+flowchart-elk TD
+    accTitle: Entry points and return paths for using climate data
+    accDescr: Start by shortlisting datasets, using climate data in a model or decision, or assessing an asset or system. The last two are grouped under Apply Climate Data. Check candidate datasets in the model. Return to selection for a finer time step or a different variable. From modelling, consult Data Transformation Methods to prepare inputs or Uncertainty and Confidence to interpret results.
+
+    subgraph A["Apply Climate Data"]
+        M("<b>Models and decisions</b><br/><i>Start here to bring climate data into a model</i>")
+        R("<b>Climate Vulnerability and Risk Assessment</b><br/><i>Start here to assess an asset or system</i>")
+    end
+
+    D("<b>Find and Compare Climate Datasets</b><br/><i>Start here to shortlist data</i>")
+    T("<b>Data Transformation Methods</b>")
+    U("<b>Uncertainty and Confidence</b>")
+
+    D -->|Check data in the model| M
+    M -->|Need a finer time step| D
+    R -->|New hazard needs a different variable| D
+    M -->|Prepare model inputs| T
+    M -->|Interpret results| U
+
+    style A fill:#f1f6fc,stroke:#839fbd,color:#183758
+    classDef application fill:#deecfb,stroke:#527694,color:#183758
+    classDef selection fill:#dff3ed,stroke:#467f70,color:#143e34
+    classDef reference fill:#fff2d9,stroke:#987343,color:#4f3518
+    class M,R application
+    class D selection
+    class T,U reference
+    linkStyle default stroke:#526173,stroke-width:1.5px
+```
+:::
