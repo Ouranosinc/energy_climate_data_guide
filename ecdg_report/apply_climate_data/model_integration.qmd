@@ -85,6 +85,8 @@ Results may be presented for quantities relevant to the assessment, such as annu
 
 Confidence is distinct from uncertainty. A distinction can also be made between confidence in the direction and magnitude of a projected change (signal confidence) and confidence in the quantitative use of the data for an application (data confidence). These concepts are discussed in [Uncertainty and Confidence](../climate_data_fundamentals/Uncertainty_Confidence.qmd#confidence-in-the-analysis).
 
+For a Canadian example, see how the [CRBCPI confidence tiers](../climate_data_fundamentals/Uncertainty_Confidence.qmd#crbcpi-confidence-tiers-for-climatic-design-variables) guide the use of regional projected change factors in engineering design, risk analysis, and exploratory assessments.
+
 
 ## Risk and Vulnerability
 

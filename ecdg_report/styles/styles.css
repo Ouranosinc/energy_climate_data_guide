@@ -1,4 +1,15 @@
 /* css styles */
+main#quarto-document-content :is(p, li, td, .csl-entry) a:any-link:not(.btn, .anchorjs-link, .lightbox) {
+  color: #45657e;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+main#quarto-document-content :is(p, li, td, .csl-entry) a:any-link:not(.btn, .anchorjs-link, .lightbox):is(:hover, :focus-visible) {
+  color: #29465b;
+}
+
 .contributing-authors-table th,
 .contributing-authors-table td {
   text-align: left;

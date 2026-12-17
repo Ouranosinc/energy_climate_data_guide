@@ -36,7 +36,7 @@ Measurements of conductor temperature or sag, together with local weather and cu
 ### Key Climate Inputs
 Air temperature, wind speed and direction, and solar radiation affect conductor temperature. Local observations help characterize present conditions. The analysis should consider whether hot, sunny and low-wind conditions occur together rather than combining variables without documenting the assumption.
 
-For a climate-informed design or upgrade review, plausible future conditions over the asset's expected life should be examined, including the timing and duration of hot events. The choice of future conditions should reflect the underlying uncertainty. See the guide's [climate-dataset overview](../../climate_data_fundamentals/Climate_Datasets_Overview.qmd) and [uncertainty guidance](../../climate_data_fundamentals/Uncertainty_Confidence.qmd).
+For a climate-informed design or upgrade review, plausible future conditions over the asset's expected life should be examined, including the timing and duration of hot events. The choice of future conditions should reflect the underlying uncertainty. See the guide's [climate-dataset overview](../../climate_data_fundamentals/Climate_Datasets_Overview.qmd) and [uncertainty guidance](../../climate_data_fundamentals/Uncertainty_Confidence.qmd#crbcpi-confidence-tiers-for-climatic-design-variables).
 :::
 
 :::{#non-climate-inputs-callout .callout collapse="true"}
