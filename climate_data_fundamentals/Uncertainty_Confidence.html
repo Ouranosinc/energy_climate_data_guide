@@ -631,7 +631,10 @@ div.csl-indent {
   <li><a href="#scenario-uncertainty" id="toc-scenario-uncertainty" class="nav-link" data-scroll-target="#scenario-uncertainty">Scenario Uncertainty</a></li>
   <li><a href="#relationship-to-aleatory-and-epistemic-uncertainty" id="toc-relationship-to-aleatory-and-epistemic-uncertainty" class="nav-link" data-scroll-target="#relationship-to-aleatory-and-epistemic-uncertainty">Relationship to Aleatory and Epistemic Uncertainty</a></li>
   </ul></li>
-  <li><a href="#confidence-in-the-analysis" id="toc-confidence-in-the-analysis" class="nav-link" data-scroll-target="#confidence-in-the-analysis">Confidence in the Analysis</a></li>
+  <li><a href="#confidence-in-the-analysis" id="toc-confidence-in-the-analysis" class="nav-link" data-scroll-target="#confidence-in-the-analysis">Confidence in the Analysis</a>
+  <ul>
+  <li><a href="#crbcpi-confidence-tiers-for-climatic-design-variables" id="toc-crbcpi-confidence-tiers-for-climatic-design-variables" class="nav-link" data-scroll-target="#crbcpi-confidence-tiers-for-climatic-design-variables">CRBCPI Confidence Tiers for Climatic Design Variables</a></li>
+  </ul></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
@@ -686,16 +689,81 @@ div.csl-indent {
 <p>Confidence in climate data must be distinguished from uncertainty. It refers to the level of reliability or trust that can be applied to a climate dataset, projection, or parameter. According to the IPCC, confidence is defined as the “validity of a finding, based on the type, amount, quality, and consistency of evidence (e.g., mechanistic understanding, theory, data, models, expert judgment) and the degree of agreement [between models].” (<span class="citation" data-cites="mastrandrea2010">Mastrandrea <em>et al.</em> (<a href="#ref-mastrandrea2010" role="doc-biblioref">2010</a>)</span>).</p>
 <p>It is important to distinguish confidence from uncertainty. For example, a parameter might have a wide range of possible values (high uncertainty), but if those values are well-supported by extensive research and consistent evidence, we can still have high confidence in the analysis. Conversely, a narrow range of projections might be less trustworthy if the underlying models do not adequately represent key processes.</p>
 <p>The IPCC communicates findings using both confidence levels (ranging from “very low” to “very high”) and likelihood terms (such as “virtually certain” or “exceptionally unlikely”) to describe the probability of specific climate outcomes. Likelihood terms are tied to quantitative probability ranges, while confidence levels reflect the quality, consistency and agreement of the scientific evidence. Agreement among ensemble members may contribute to an assessment of confidence, but ensemble agreement alone does not establish confidence because the quality and independence of the evidence must also be considered.</p>
-<p><span class="citation" data-cites="cannon_2020">Cannon <em>et al.</em> (<a href="#ref-cannon_2020" role="doc-biblioref">2020</a>)</span> have also produced generic confidence tiers to regional-scale projections for all of Canada. They recommend using high to medium confidence indicators for engineering design, as they are supported by strong evidence. Medium to high confidence indicators are suitable for risk analysis, cost/benefit analysis, and exploratory studies, and may sometimes be used in design. Low confidence indicators can be used for exploring the impacts of climate change or loading or structural reliability.</p>
 <p><strong>Signal Confidence:</strong> This is the amount of confidence that can be placed in the overall trend in terms of magnitude and direction of the climate data or climate indicator.</p>
 <p><strong>Data Confidence:</strong> This is the amount of confidence that can be placed in the quantitative use of the climate data itself for applications.</p>
 <p>The signal confidence is generally higher than the confidence we may place in data. For example, we may have numerous studies and agreement among climate models that gives greater confidence in a <em>signal</em> that extreme precipitation is increasing. However, those same studies may give a range of values for a 1:100 year flood so there may be somewhat less confidence in the <em>data</em> itself as it is used directly. Both forms of confidence should be considered in decision making.</p>
+<section id="crbcpi-confidence-tiers-for-climatic-design-variables" class="level3">
+<h3 class="anchored" data-anchor-id="crbcpi-confidence-tiers-for-climatic-design-variables">CRBCPI Confidence Tiers for Climatic Design Variables</h3>
+<p>The Climate-Resilient Buildings and Core Public Infrastructure (CRBCPI) assessment assigned confidence tiers to its regional-scale projected change factors for climatic design variables <span class="citation" data-cites="cannon_2020">(<a href="#ref-cannon_2020" role="doc-biblioref">Cannon <em>et al.</em> 2020 sec. 1.2</a>)</span>.</p>
+<p>A projected change factor describes how a climatic design variable is projected to change from a baseline at a given <a href="../climate_data_fundamentals/Time_horizons_GWL.html#global-warming-levels">level of global warming</a>. Depending on the variable, it is expressed as a difference or a multiplier. Adding the difference to an appropriate baseline value or multiplying that value by the factor gives an estimated future value <span class="citation" data-cites="ECCC2021">(<a href="#ref-ECCC2021" role="doc-biblioref">Environment and Climate Change Canada (ECCC) 2021 secs. 4 and 5.4</a>)</span>.</p>
+<p>The plain-language summary explains how each tier guides the use of those estimates <span class="citation" data-cites="ECCC2021">(<a href="#ref-ECCC2021" role="doc-biblioref">Environment and Climate Change Canada (ECCC) 2021 sec. 5.1</a>)</span>.</p>
+<table class="table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 32%">
+<col style="width: 53%">
+</colgroup>
+<thead>
+<tr>
+<th scope="col">
+CRBCPI confidence tier
+</th>
+<th scope="col">
+How to use the projected change factor
+</th>
+<th scope="col">
+Climatic design variables
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">
+Tier 1 — High
+</th>
+<td>
+Consider the factor when designing new infrastructure. It can also be used with care in detailed risk assessments and adaptation planning.
+</td>
+<td>
+<strong>Temperature</strong><br>Maximum and minimum mean daily air temperature, annual mean air temperature<br>January design temperatures (1% and 2.5%), July design temperatures (2.5% dry and wet)<br>Heating degree-days below 18 °C
+</td>
+</tr>
+<tr>
+<th scope="row">
+Tier 2 — Medium
+</th>
+<td>
+Use the factor to frame plausible future changes in risk or cost-benefit analyses, or to explore uncertainty in design.
+</td>
+<td>
+<strong>Precipitation</strong><br>Annual total precipitation, annual rainfall<br>15-minute rainfall (1-in-10-year), one-day rainfall (1-in-50-year)
+</td>
+</tr>
+<tr>
+<th scope="row">
+Tier 3 — Low
+</th>
+<td>
+Use the factor for exploratory regional assessments, such as examining how structural reliability responds to different warming and loading assumptions. Direct use in design is discouraged.
+</td>
+<td>
+<strong>Moisture</strong> — Relative humidity<br> <strong>Ice and snow</strong> — Ice accretion thickness (1-in-20-year), permafrost extent, rain load (1-in-50-year), snow load (1-in-50-year)<br> <strong>Wind</strong> — Hourly wind pressures (1-in-10-, 1-in-25-, 1-in-50-, and 1-in-100-year), driving rain wind pressure (1-in-5-year)
+</td>
+</tr>
+</tbody>
+</table>
+<p><em>Adapted from <a href="https://publications.gc.ca/collections/collection_2022/eccc/En4-454-2022-eng.pdf#page=7">Section 5.1 and Table 1 of the CRBCPI Plain Language Summary</a>.</em></p>
+<p>These tiers apply to CRBCPI’s regional estimates. Confidence is lower for local estimates, where natural variability can obscure the climate signal and regional models may miss important local processes. The tiers also exclude <a href="#scenario-uncertainty">uncertainty across emissions scenarios</a>. For a specific asset, follow applicable codes and standards for prescribed design values and assess whether the projected change factor is suitable for the site and the engineering decision.</p>
+</section>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-cannon_2020" class="csl-entry" role="listitem">
 Cannon, A. J., Jeong, D. I., Zhang, Xuebin., &amp; Zwiers, F. W. (2020). <em>Climate-resilient buildings and core public infrastructure: An assessment of the impact of climate change on climatic design data in canada</em>, Environment; Climate Change Canada. Retrieved from <a href="https://publications.gc.ca/collections/collection_2021/eccc/En4-415-2020-eng.pdf">https://publications.gc.ca/collections/collection_2021/eccc/En4-415-2020-eng.pdf</a>
+</div>
+<div id="ref-ECCC2021" class="csl-entry" role="listitem">
+Environment and Climate Change Canada (ECCC). (2021). <em>Climate-resilient buildings and core public infrastructure report: Plain language summary</em>, Government of Canada, Ottawa, ON. Retrieved from <a href="https://publications.gc.ca/collections/collection_2022/eccc/En4-454-2022-eng.pdf">https://publications.gc.ca/collections/collection_2022/eccc/En4-454-2022-eng.pdf</a>
 </div>
 <div id="ref-mastrandrea2010" class="csl-entry" role="listitem">
 Mastrandrea, M. D., Field, C. B., Stocker, F., T, … Zwiers, F. W. (2010). <em>Guidance note for lead authors of the IPCC fifth assessment report on consistent treatment of uncertainties</em>, Intergovernmental Panel on Climate Change (IPCC). Retrieved from <a href="https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf">https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf</a>
